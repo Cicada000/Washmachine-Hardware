@@ -1,0 +1,31 @@
+# Keil µVision build output
+/Objects/
+/Listings/
+*.axf
+*.crf
+*.d
+*.dep
+*.hex
+*.lnp
+*.lst
+*.map
+*.o
+*.obj
+*.omf
+*.__i
+
+# Keil user state and debug logs
+*.uvguix.*
+*.uvgui.*
+JLinkLog.txt
+
+# OS metadata, caches, and temporary files
+.DS_Store
+._*
+Desktop.ini
+Thumbs.db
+.cache/
+*.bak
+*.tmp
+*.swp
+*~
